@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 資料檔太大，不進版控（用 download_data.py 隨時能重抓）
+data/
+
+# 每台機器自己跑的環境檢查產物
+setup_check.png
+
+# macOS
+.DS_Store

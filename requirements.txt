@@ -1,0 +1,15 @@
+# AI 生理訊號分析 — 4 週共用套件
+# 安裝：source .venv/bin/activate && pip install -r requirements.txt
+
+mne==1.12.1          # week1：讀 EDF、濾波、功率頻譜
+numpy                # 全程：陣列運算
+scipy                # week3/4：濾波、找峰、Welch 頻譜
+pandas               # week2/4：CSV 檢索、特徵表
+matplotlib           # 全程：畫圖
+scikit-learn         # week4：機器學習
+wfdb==4.3.1          # week3/4：下載與讀取 PhysioNet ECG 資料
+neurokit2==0.2.13    # week3/4：HRV 指標「對答案」用
+requests             # week2：下載論文 open data
+
+# --- 課堂選配（自學用不到，可跳過）---
+pyserial             # week3 課堂：讀 Arduino 序列埠
